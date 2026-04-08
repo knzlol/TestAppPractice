@@ -18,7 +18,7 @@ class MainActivity : AppCompatActivity() {
 
 
         // текстура текста (а не будет её)
-        // кнопка
+        // кнопка 123
         val btn: Button = findViewById(R.id.btn_1)
 
         btn.setOnClickListener {
