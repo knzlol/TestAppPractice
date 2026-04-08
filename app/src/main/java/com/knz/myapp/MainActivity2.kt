@@ -7,9 +7,10 @@ import com.knz.myapp.databinding.ActivityMain2Binding
 
 class MainActivity2 : AppCompatActivity() {
     private lateinit var binding: ActivityMain2Binding
-
+// 123
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+
 
         binding = ActivityMain2Binding.inflate(layoutInflater)
         setContentView(binding.root)
