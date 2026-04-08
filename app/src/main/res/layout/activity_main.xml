@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:background="@drawable/fon">
+
+    <TextView
+        android:id="@+id/tv_Hello"
+        android:layout_width="409dp"
+        android:layout_height="84dp"
+        android:layout_gravity="center_vertical"
+        android:background="@color/green"
+        android:gravity="center"
+        android:padding="20dp"
+        android:text="@string/welcome"
+        android:textAllCaps="true"
+        android:textColor="@color/blue"
+        android:textSize="30sp"
+        android:textStyle="bold|italic"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <EditText
+        android:id="@+id/editText"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_margin="45dp"
+        android:layout_marginTop="16dp"
+        android:autofillHints="name"
+        android:gravity="center"
+        android:hint="@string/str2"
+        android:inputType="textPersonName"
+        android:shadowColor="@color/black"
+        android:textColorHint="@color/green"
+        app:backgroundTint="@color/green"
+        app:layout_constraintTop_toBottomOf="@+id/tv_Hello"
+        tools:layout_editor_absoluteX="35dp" />
+
+    <Button
+        android:id="@+id/btn_1"
+        android:layout_width="275dp"
+        android:layout_height="53dp"
+        android:layout_marginBottom="92dp"
+        android:text="@string/button_1"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/editText"
+        app:layout_constraintVertical_bias="1.0" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
