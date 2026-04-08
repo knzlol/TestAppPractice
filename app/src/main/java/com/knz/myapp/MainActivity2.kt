@@ -11,6 +11,7 @@ class MainActivity2 : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
+
         binding = ActivityMain2Binding.inflate(layoutInflater)
         setContentView(binding.root)
         // val text : TextView = findViewById(R.id.tv_Hello)
